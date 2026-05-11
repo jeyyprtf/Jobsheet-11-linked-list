@@ -83,5 +83,6 @@ public class main {
             }
 
         } while (pilihan != 0);
+        input.close();
     }
 }
